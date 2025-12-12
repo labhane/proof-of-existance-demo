@@ -1,0 +1,77 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/Users/vaibs/playground/vaibs-blockchain/proof-of-existence-demo/contracts/ProofOfExistence.sol": {
+      "lastModificationDate": 1765539660806,
+      "contentHash": "481dbeac40182f52d3170f23a1283504",
+      "sourceName": "contracts/ProofOfExistence.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "ProofOfExistence"
+      ]
+    },
+    "/Users/vaibs/playground/vaibs-blockchain/v2/proof-of-existence-demo/contracts/ProofOfExistence.sol": {
+      "lastModificationDate": 1765553689477,
+      "contentHash": "481dbeac40182f52d3170f23a1283504",
+      "sourceName": "contracts/ProofOfExistence.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "ProofOfExistence"
+      ]
+    }
+  }
+}

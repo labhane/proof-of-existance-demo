@@ -1,0 +1,9 @@
+node_modules
+frontend/node_modules
+deployed
+.cache
+.env
+dist
+frontend/dist
+.git
+.DS_Store

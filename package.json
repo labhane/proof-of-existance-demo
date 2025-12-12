@@ -1,0 +1,26 @@
+{
+  "name": "proof-of-existence-demo",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Local demo: register and verify file hashes on a local Hardhat chain with a React UI",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "node": "npx hardhat node",
+    "deploy-local": "npx hardhat run --network localhost scripts/deploy.js",
+    "register": "npx hardhat run --network localhost scripts/register.js --",
+    "verify": "npx hardhat run --network localhost scripts/verify.js --",
+    "test": "npx hardhat test",
+    "ui": "npm --prefix frontend run dev",
+    "ui-build": "npm --prefix frontend run build",
+    "ui-preview": "npm --prefix frontend run preview",
+    "demo": "concurrently -k -n NODE,DEPLOY,UI -c green,blue,magenta \"npm run node\" \"wait-on tcp:127.0.0.1:8545 && npm run compile && npm run deploy-local\" \"wait-on file:frontend/src/contractInfo.json && npm run ui\"",
+    "make-zip": "node scripts/makeZip.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "adm-zip": "^0.5.10",
+    "concurrently": "^8.2.2",
+    "hardhat": "^2.22.6",
+    "wait-on": "^7.2.0"
+  }
+}
